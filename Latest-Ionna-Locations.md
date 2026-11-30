@@ -1,8 +1,8 @@
 # Ionna Locations Report
 
 **286 locations**\
-Data gathered 2026-11-23\
-Report generated 2026-11-23 10:10
+Data gathered 2026-11-30\
+Report generated 2026-11-30 09:49
 
 ## Locations by State
 
@@ -22,7 +22,7 @@ Report generated 2026-11-23 10:10
 <tr><td>MA</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
 <tr><td>MD</td><td>7</td><td>3</td><td>0</td><td>10</td></tr>
 <tr><td>MI</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
-<tr><td>MN</td><td>14</td><td>1</td><td>1</td><td>16</td></tr>
+<tr><td>MN</td><td>15</td><td>1</td><td>0</td><td>16</td></tr>
 <tr><td>MO</td><td>6</td><td>0</td><td>0</td><td>6</td></tr>
 <tr><td>NC</td><td>16</td><td>0</td><td>0</td><td>16</td></tr>
 <tr><td>NH</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
@@ -33,7 +33,7 @@ Report generated 2026-11-23 10:10
 <tr><td>OH</td><td>8</td><td>0</td><td>0</td><td>8</td></tr>
 <tr><td>OK</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
 <tr><td>OR</td><td>2</td><td>1</td><td>1</td><td>4</td></tr>
-<tr><td>PA</td><td>7</td><td>3</td><td>0</td><td>10</td></tr>
+<tr><td>PA</td><td>8</td><td>2</td><td>0</td><td>10</td></tr>
 <tr><td>SC</td><td>10</td><td>0</td><td>0</td><td>10</td></tr>
 <tr><td>TX</td><td>22</td><td>4</td><td>0</td><td>26</td></tr>
 <tr><td>UT</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
@@ -42,7 +42,7 @@ Report generated 2026-11-23 10:10
 <tr><td>WA</td><td>10</td><td>1</td><td>0</td><td>11</td></tr>
 <tr><td>WI</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
 </tbody>
-<tfoot><tr><th>Total (32 states)</th><th>228</th><th>56</th><th>2</th><th>286</th></tr></tfoot>
+<tfoot><tr><th>Total (32 states)</th><th>230</th><th>55</th><th>1</th><th>286</th></tr></tfoot>
 </table>
 
 ## Locations by Type
@@ -63,7 +63,7 @@ Report generated 2026-11-23 10:10
 <table>
 <thead><tr><th>State</th><th>Rechargery</th></tr></thead>
 <tbody>
-<tr><th colspan="2">Open (228)</th></tr>
+<tr><th colspan="2">Open (230)</th></tr>
 <tr><td>AR</td><td>🟩 Little Rock, AR Rechargery @ Casey&#39;s - Stagecoach Rd</td></tr>
 <tr><td>AZ</td><td>🟩 Anthem, AZ Rechargery @ Circle K - W Anthem Way</td></tr>
 <tr><td>AZ</td><td>🟩 Goodyear, AZ Rechargery @ Circle K - W McDowell Rd</td></tr>
@@ -182,6 +182,7 @@ Report generated 2026-11-23 10:10
 <tr><td>MN</td><td>🟩 Jordan, MN Rechargery @ Circle K - Triangle Ln</td></tr>
 <tr><td>MN</td><td>🟩 Lino Lakes, MN Rechargery @ Casey&#39;s -</td></tr>
 <tr><td>MN</td><td>🟩 Mendota Heights, MN Rechargery Relay - Main St</td></tr>
+<tr><td>MN</td><td>🟩 Oakdale, MN Rechargery @ Hyvee - 10th St N</td></tr>
 <tr><td>MN</td><td>🟩 Plymouth, MN Rechargery @ Circle K - Fernbrook Ln</td></tr>
 <tr><td>MN</td><td>🟩 Rochester, MN Rechargery @ Circle K - Assisi Dr NW</td></tr>
 <tr><td>MN</td><td>🟩 Roseville, MN Rechargery Relay - Twin Lakes Pkwy</td></tr>
@@ -237,6 +238,7 @@ Report generated 2026-11-23 10:10
 <tr><td>OR</td><td>🟩 Medford, OR Rechargery - S Riverside Ave</td></tr>
 <tr><td>PA</td><td>🟩 Bensalem, PA Rechargery Relay - Bristol Rd</td></tr>
 <tr><td>PA</td><td>🟩 Bridgeville, PA Rechargery @ Sheetz - Washington Pike</td></tr>
+<tr><td>PA</td><td>🟩 Chadds Ford, PA Rechargery @ Wawa - Naamans Creek Rd</td></tr>
 <tr><td>PA</td><td>🟩 Chester Springs, PA Rechargery @ Wawa - Ticonderoga Blvd</td></tr>
 <tr><td>PA</td><td>🟩 King of Prussia, PA Rechargery @ Wawa - W DeKalb Pike</td></tr>
 <tr><td>PA</td><td>🟩 Kutztown, PA Rechargery @ Sheetz - Golden Key Rd</td></tr>
@@ -292,7 +294,7 @@ Report generated 2026-11-23 10:10
 <tr><td>WA</td><td>🟩 Vancouver, WA Rechargery Relay - SE 15th St</td></tr>
 <tr><td>WI</td><td>🟩 Janesville, WI Rechargery Relay - Morse St</td></tr>
 <tr><td>WI</td><td>🟩 Lake Delton, WI Rechargery Relay - Gasser Rd</td></tr>
-<tr><th colspan="2">Opening Soon (56)</th></tr>
+<tr><th colspan="2">Opening Soon (55)</th></tr>
 <tr><td>AZ</td><td>🟨 Surprise, AZ Rechargery Relay - W Greenway Rd</td></tr>
 <tr><td>AZ</td><td>🟨 Tucson, AZ Rechargery Relay - E Tucson Marketplace Blvd</td></tr>
 <tr><td>CA</td><td>🟨 Antelope, CA Rechargery Relay - Elverta Rd</td></tr>
@@ -339,7 +341,6 @@ Report generated 2026-11-23 10:10
 <tr><td>NV</td><td>🟨 Las Vegas, NV Rechargery Relay - South Maryland Pkwy</td></tr>
 <tr><td>NY</td><td>🟨 Manhasset, NY Rechargery Relay - Northern Blvd</td></tr>
 <tr><td>OR</td><td>🟨 Beaverton, OR Rechargery Relay - SW Hart Rd</td></tr>
-<tr><td>PA</td><td>🟨 Chadds Ford, PA Rechargery @ Wawa - Naamans Creek Rd</td></tr>
 <tr><td>PA</td><td>🟨 Jenkintown, PA Rechargery @ Wawa - Old York Rd</td></tr>
 <tr><td>PA</td><td>🟨 Philadelphia, PA Rechargery @ Wawa - Roosevelt Blvd</td></tr>
 <tr><td>TX</td><td>🟨 Alvord, TX Rechagery Relay - N U.S. 287</td></tr>
@@ -349,8 +350,7 @@ Report generated 2026-11-23 10:10
 <tr><td>UT</td><td>🟨 Sandy, UT Rechargery - W 10600 S</td></tr>
 <tr><td>VA</td><td>🟨 Stafford, VA Rechargery @ Wawa - Richmond Hwy</td></tr>
 <tr><td>WA</td><td>🟨 Tukwila, WA Rechargery Relay - Tukwila Intl Blvd</td></tr>
-<tr><th colspan="2">Temporarily Closed (2)</th></tr>
-<tr><td>MN</td><td>🟥 Oakdale, MN Rechargery @ Hyvee - 10th St N</td></tr>
+<tr><th colspan="2">Temporarily Closed (1)</th></tr>
 <tr><td>OR</td><td>🟥 Ashland, OR Rechargery Relay - S Valley View Rd</td></tr>
 </tbody>
 <tfoot><tr><th>Total (3 statuses)</th><th>286</th></tr></tfoot>
