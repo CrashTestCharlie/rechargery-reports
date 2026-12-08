@@ -1,8 +1,8 @@
 # Ionna Locations Report
 
-**286 locations**\
-Data gathered 2026-11-30\
-Report generated 2026-11-30 09:49
+**289 locations**\
+Data gathered 2026-12-07\
+Report generated 2026-12-07 20:16
 
 ## Locations by State
 
@@ -11,7 +11,7 @@ Report generated 2026-11-30 09:49
 <tbody>
 <tr><td>AR</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
 <tr><td>AZ</td><td>6</td><td>2</td><td>0</td><td>8</td></tr>
-<tr><td>CA</td><td>21</td><td>22</td><td>0</td><td>43</td></tr>
+<tr><td>CA</td><td>21</td><td>23</td><td>0</td><td>44</td></tr>
 <tr><td>CO</td><td>6</td><td>2</td><td>0</td><td>8</td></tr>
 <tr><td>CT</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
 <tr><td>FL</td><td>32</td><td>5</td><td>0</td><td>37</td></tr>
@@ -32,9 +32,9 @@ Report generated 2026-11-30 09:49
 <tr><td>NY</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
 <tr><td>OH</td><td>8</td><td>0</td><td>0</td><td>8</td></tr>
 <tr><td>OK</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
-<tr><td>OR</td><td>2</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>OR</td><td>2</td><td>3</td><td>0</td><td>5</td></tr>
 <tr><td>PA</td><td>8</td><td>2</td><td>0</td><td>10</td></tr>
-<tr><td>SC</td><td>10</td><td>0</td><td>0</td><td>10</td></tr>
+<tr><td>SC</td><td>10</td><td>1</td><td>0</td><td>11</td></tr>
 <tr><td>TX</td><td>22</td><td>4</td><td>0</td><td>26</td></tr>
 <tr><td>UT</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
 <tr><td>VA</td><td>4</td><td>1</td><td>0</td><td>5</td></tr>
@@ -42,7 +42,7 @@ Report generated 2026-11-30 09:49
 <tr><td>WA</td><td>10</td><td>1</td><td>0</td><td>11</td></tr>
 <tr><td>WI</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
 </tbody>
-<tfoot><tr><th>Total (32 states)</th><th>230</th><th>55</th><th>1</th><th>286</th></tr></tfoot>
+<tfoot><tr><th>Total (32 states)</th><th>230</th><th>59</th><th>0</th><th>289</th></tr></tfoot>
 </table>
 
 ## Locations by Type
@@ -51,11 +51,11 @@ Report generated 2026-11-30 09:49
 <thead><tr><th>Type</th><th>Locations</th></tr></thead>
 <tbody>
 <tr><td>Rechargery</td><td>12</td></tr>
-<tr><td>Rechargery @</td><td>142</td></tr>
+<tr><td>Rechargery @</td><td>144</td></tr>
 <tr><td>Rechargery Beacon</td><td>1</td></tr>
-<tr><td>Rechargery Relay</td><td>131</td></tr>
+<tr><td>Rechargery Relay</td><td>132</td></tr>
 </tbody>
-<tfoot><tr><th>Total (4 types)</th><th>286</th></tr></tfoot>
+<tfoot><tr><th>Total (4 types)</th><th>289</th></tr></tfoot>
 </table>
 
 ## Locations by Status
@@ -294,7 +294,7 @@ Report generated 2026-11-30 09:49
 <tr><td>WA</td><td>🟩 Vancouver, WA Rechargery Relay - SE 15th St</td></tr>
 <tr><td>WI</td><td>🟩 Janesville, WI Rechargery Relay - Morse St</td></tr>
 <tr><td>WI</td><td>🟩 Lake Delton, WI Rechargery Relay - Gasser Rd</td></tr>
-<tr><th colspan="2">Opening Soon (55)</th></tr>
+<tr><th colspan="2">Opening Soon (59)</th></tr>
 <tr><td>AZ</td><td>🟨 Surprise, AZ Rechargery Relay - W Greenway Rd</td></tr>
 <tr><td>AZ</td><td>🟨 Tucson, AZ Rechargery Relay - E Tucson Marketplace Blvd</td></tr>
 <tr><td>CA</td><td>🟨 Antelope, CA Rechargery Relay - Elverta Rd</td></tr>
@@ -303,6 +303,7 @@ Report generated 2026-11-30 09:49
 <tr><td>CA</td><td>🟨 Bell, CA Rechargery Relay - Atlantic Ave</td></tr>
 <tr><td>CA</td><td>🟨 Coalinga, CA Rechargery Relay - W Dorris Ave</td></tr>
 <tr><td>CA</td><td>🟨 Corona, CA Rechargery Relay - Green River Rd</td></tr>
+<tr><td>CA</td><td>🟨 Fresno, CA Rechargery @ Circle K - N Peach Ave</td></tr>
 <tr><td>CA</td><td>🟨 Gilroy, CA Rechargery Relay - Chestnut St</td></tr>
 <tr><td>CA</td><td>🟨 Granite Bay, CA Rechargery Relay - Auburn Folsom Rd</td></tr>
 <tr><td>CA</td><td>🟨 Lodi, CA Rechargery Relay - W Lockeford St</td></tr>
@@ -340,9 +341,12 @@ Report generated 2026-11-30 09:49
 <tr><td>NV</td><td>🟨 Las Vegas, NV Rechargery Relay - S Decatur Blvd</td></tr>
 <tr><td>NV</td><td>🟨 Las Vegas, NV Rechargery Relay - South Maryland Pkwy</td></tr>
 <tr><td>NY</td><td>🟨 Manhasset, NY Rechargery Relay - Northern Blvd</td></tr>
+<tr><td>OR</td><td>🟨 Ashland, OR Rechargery Relay - S Valley View Rd</td></tr>
 <tr><td>OR</td><td>🟨 Beaverton, OR Rechargery Relay - SW Hart Rd</td></tr>
+<tr><td>OR</td><td>🟨 Portland, OR Rechargery Relay - NW West Union Rd</td></tr>
 <tr><td>PA</td><td>🟨 Jenkintown, PA Rechargery @ Wawa - Old York Rd</td></tr>
 <tr><td>PA</td><td>🟨 Philadelphia, PA Rechargery @ Wawa - Roosevelt Blvd</td></tr>
+<tr><td>SC</td><td>🟨 Gaffney, SC Rechargery @ Circle K - Shelby Hwy</td></tr>
 <tr><td>TX</td><td>🟨 Alvord, TX Rechagery Relay - N U.S. 287</td></tr>
 <tr><td>TX</td><td>🟨 Dallas, TX Rechargery - North Hall Street</td></tr>
 <tr><td>TX</td><td>🟨 Houston, TX Rechargery Relay - North Fwy</td></tr>
@@ -350,8 +354,6 @@ Report generated 2026-11-30 09:49
 <tr><td>UT</td><td>🟨 Sandy, UT Rechargery - W 10600 S</td></tr>
 <tr><td>VA</td><td>🟨 Stafford, VA Rechargery @ Wawa - Richmond Hwy</td></tr>
 <tr><td>WA</td><td>🟨 Tukwila, WA Rechargery Relay - Tukwila Intl Blvd</td></tr>
-<tr><th colspan="2">Temporarily Closed (1)</th></tr>
-<tr><td>OR</td><td>🟥 Ashland, OR Rechargery Relay - S Valley View Rd</td></tr>
 </tbody>
-<tfoot><tr><th>Total (3 statuses)</th><th>286</th></tr></tfoot>
+<tfoot><tr><th>Total (2 statuses)</th><th>289</th></tr></tfoot>
 </table>
