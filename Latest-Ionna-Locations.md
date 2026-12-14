@@ -1,8 +1,8 @@
 # Ionna Locations Report
 
-**289 locations**\
-Data gathered 2026-12-07\
-Report generated 2026-12-07 20:16
+**293 locations**\
+Data gathered 2026-12-14\
+Report generated 2026-12-14 09:51
 
 ## Locations by State
 
@@ -10,17 +10,17 @@ Report generated 2026-12-07 20:16
 <thead><tr><th>State</th><th>Open</th><th>Opening Soon</th><th>Temporarily Closed</th><th>Total</th></tr></thead>
 <tbody>
 <tr><td>AR</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
-<tr><td>AZ</td><td>6</td><td>2</td><td>0</td><td>8</td></tr>
-<tr><td>CA</td><td>21</td><td>23</td><td>0</td><td>44</td></tr>
+<tr><td>AZ</td><td>6</td><td>4</td><td>0</td><td>10</td></tr>
+<tr><td>CA</td><td>24</td><td>21</td><td>0</td><td>45</td></tr>
 <tr><td>CO</td><td>6</td><td>2</td><td>0</td><td>8</td></tr>
 <tr><td>CT</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
-<tr><td>FL</td><td>32</td><td>5</td><td>0</td><td>37</td></tr>
+<tr><td>FL</td><td>34</td><td>4</td><td>0</td><td>38</td></tr>
 <tr><td>GA</td><td>11</td><td>1</td><td>0</td><td>12</td></tr>
 <tr><td>IL</td><td>14</td><td>0</td><td>0</td><td>14</td></tr>
 <tr><td>IN</td><td>5</td><td>0</td><td>0</td><td>5</td></tr>
 <tr><td>KS</td><td>3</td><td>0</td><td>0</td><td>3</td></tr>
 <tr><td>MA</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
-<tr><td>MD</td><td>7</td><td>3</td><td>0</td><td>10</td></tr>
+<tr><td>MD</td><td>8</td><td>2</td><td>0</td><td>10</td></tr>
 <tr><td>MI</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
 <tr><td>MN</td><td>15</td><td>1</td><td>0</td><td>16</td></tr>
 <tr><td>MO</td><td>6</td><td>0</td><td>0</td><td>6</td></tr>
@@ -42,7 +42,7 @@ Report generated 2026-12-07 20:16
 <tr><td>WA</td><td>10</td><td>1</td><td>0</td><td>11</td></tr>
 <tr><td>WI</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
 </tbody>
-<tfoot><tr><th>Total (32 states)</th><th>230</th><th>59</th><th>0</th><th>289</th></tr></tfoot>
+<tfoot><tr><th>Total (32 states)</th><th>236</th><th>57</th><th>0</th><th>293</th></tr></tfoot>
 </table>
 
 ## Locations by Type
@@ -51,11 +51,11 @@ Report generated 2026-12-07 20:16
 <thead><tr><th>Type</th><th>Locations</th></tr></thead>
 <tbody>
 <tr><td>Rechargery</td><td>12</td></tr>
-<tr><td>Rechargery @</td><td>144</td></tr>
+<tr><td>Rechargery @</td><td>147</td></tr>
 <tr><td>Rechargery Beacon</td><td>1</td></tr>
-<tr><td>Rechargery Relay</td><td>132</td></tr>
+<tr><td>Rechargery Relay</td><td>133</td></tr>
 </tbody>
-<tfoot><tr><th>Total (4 types)</th><th>289</th></tr></tfoot>
+<tfoot><tr><th>Total (4 types)</th><th>293</th></tr></tfoot>
 </table>
 
 ## Locations by Status
@@ -63,7 +63,7 @@ Report generated 2026-12-07 20:16
 <table>
 <thead><tr><th>State</th><th>Rechargery</th></tr></thead>
 <tbody>
-<tr><th colspan="2">Open (230)</th></tr>
+<tr><th colspan="2">Open (236)</th></tr>
 <tr><td>AR</td><td>🟩 Little Rock, AR Rechargery @ Casey&#39;s - Stagecoach Rd</td></tr>
 <tr><td>AZ</td><td>🟩 Anthem, AZ Rechargery @ Circle K - W Anthem Way</td></tr>
 <tr><td>AZ</td><td>🟩 Goodyear, AZ Rechargery @ Circle K - W McDowell Rd</td></tr>
@@ -71,7 +71,9 @@ Report generated 2026-12-07 20:16
 <tr><td>AZ</td><td>🟩 Tempe, AZ Rechargery - N Scottsdale Rd</td></tr>
 <tr><td>AZ</td><td>🟩 Willcox, AZ Rechargery Relay - W Rex Allen Dr</td></tr>
 <tr><td>AZ</td><td>🟩 Yuma, AZ Rechargery @ Circle K - E Old Hwy 80</td></tr>
+<tr><td>CA</td><td>🟩 Antioch, CA Rechargery Relay - Lone Tree Way</td></tr>
 <tr><td>CA</td><td>🟩 Antioch, CA Rechargery Relay - Mahogany Way</td></tr>
+<tr><td>CA</td><td>🟩 Coalinga, CA Rechargery Relay - W Dorris Ave</td></tr>
 <tr><td>CA</td><td>🟩 Daly City, CA Rechargery Relay - Mission St</td></tr>
 <tr><td>CA</td><td>🟩 Escondido, CA Rechargery @ Circle K - N Centre City Pkwy</td></tr>
 <tr><td>CA</td><td>🟩 Laguna Hills, CA Rechargery Relay - Alicia Pkwy</td></tr>
@@ -90,6 +92,7 @@ Report generated 2026-12-07 20:16
 <tr><td>CA</td><td>🟩 San Jose, CA Rechargery Relay - Cahalan Ave</td></tr>
 <tr><td>CA</td><td>🟩 San Jose, CA Rechargery Relay - Story Rd</td></tr>
 <tr><td>CA</td><td>🟩 San Jose, CA Rechargery Relay – Branham Ln</td></tr>
+<tr><td>CA</td><td>🟩 Tulare, CA Rechargery Relay - East Prosperity Ave</td></tr>
 <tr><td>CA</td><td>🟩 Vista, CA Rechargery Relay - Hacienda Dr</td></tr>
 <tr><td>CA</td><td>🟩 Westminster, CA Flagship - Westminster Blvd</td></tr>
 <tr><td>CO</td><td>🟩 Colorado City, CO Rechargery @ Circle K - I-25</td></tr>
@@ -117,6 +120,8 @@ Report generated 2026-12-07 20:16
 <tr><td>FL</td><td>🟩 Orlando, FL Rechargery @ Circle K - W Sand Lake Rd</td></tr>
 <tr><td>FL</td><td>🟩 Orlando, FL Rechargery @ Wawa - Futures Dr</td></tr>
 <tr><td>FL</td><td>🟩 Orlando, FL Rechargery @ Wawa - Palm Pkwy</td></tr>
+<tr><td>FL</td><td>🟩 Orlando, FL Rechargery @ Wawa - W Sand Lake Rd</td></tr>
+<tr><td>FL</td><td>🟩 Orlando, FL Rechargery Relay - E Colonial Dr</td></tr>
 <tr><td>FL</td><td>🟩 Orlando, FL Rechargery Relay - South Orange Blossom Trail</td></tr>
 <tr><td>FL</td><td>🟩 Oviedo, FL Rechargery Relay - W Mitchell Hammock Rd</td></tr>
 <tr><td>FL</td><td>🟩 Pembroke Park, FL Rechargery @Wawa - W Hallandale Beach Blvd</td></tr>
@@ -166,6 +171,7 @@ Report generated 2026-12-07 20:16
 <tr><td>KS</td><td>🟩 WaKeeney, KS Rechargery @ 24/7 Travel Store - S 1st St</td></tr>
 <tr><td>MA</td><td>🟩 Reading, MA Rechargery Relay - Walkers Brook Dr</td></tr>
 <tr><td>MA</td><td>🟩 South Weymouth, MA Rechargery Relay - Pleasant St</td></tr>
+<tr><td>MD</td><td>🟩 Baltimore, MD Rechargery Relay - E Belvedere Ave</td></tr>
 <tr><td>MD</td><td>🟩 Elkton, MD Rechargery @ Wawa - Elkton Rd</td></tr>
 <tr><td>MD</td><td>🟩 Frederick, MD Rechargery Relay - W Patrick St</td></tr>
 <tr><td>MD</td><td>🟩 Gaithersburg, MD Rechargery Relay - S Frederick Ave</td></tr>
@@ -294,14 +300,14 @@ Report generated 2026-12-07 20:16
 <tr><td>WA</td><td>🟩 Vancouver, WA Rechargery Relay - SE 15th St</td></tr>
 <tr><td>WI</td><td>🟩 Janesville, WI Rechargery Relay - Morse St</td></tr>
 <tr><td>WI</td><td>🟩 Lake Delton, WI Rechargery Relay - Gasser Rd</td></tr>
-<tr><th colspan="2">Opening Soon (59)</th></tr>
+<tr><th colspan="2">Opening Soon (57)</th></tr>
+<tr><td>AZ</td><td>🟨 Marana, AZ Rechargery @ Circle K - W Cortaro Farms Rd</td></tr>
+<tr><td>AZ</td><td>🟨 Payson, AZ Rechargery @ Circle K - S Beeline Hwy</td></tr>
 <tr><td>AZ</td><td>🟨 Surprise, AZ Rechargery Relay - W Greenway Rd</td></tr>
 <tr><td>AZ</td><td>🟨 Tucson, AZ Rechargery Relay - E Tucson Marketplace Blvd</td></tr>
 <tr><td>CA</td><td>🟨 Antelope, CA Rechargery Relay - Elverta Rd</td></tr>
-<tr><td>CA</td><td>🟨 Antioch, CA Rechargery Relay - Lone Tree Way</td></tr>
 <tr><td>CA</td><td>🟨 Atwater, CA Rechargery Relay - Bellevue Rd</td></tr>
 <tr><td>CA</td><td>🟨 Bell, CA Rechargery Relay - Atlantic Ave</td></tr>
-<tr><td>CA</td><td>🟨 Coalinga, CA Rechargery Relay - W Dorris Ave</td></tr>
 <tr><td>CA</td><td>🟨 Corona, CA Rechargery Relay - Green River Rd</td></tr>
 <tr><td>CA</td><td>🟨 Fresno, CA Rechargery @ Circle K - N Peach Ave</td></tr>
 <tr><td>CA</td><td>🟨 Gilroy, CA Rechargery Relay - Chestnut St</td></tr>
@@ -318,19 +324,17 @@ Report generated 2026-12-07 20:16
 <tr><td>CA</td><td>🟨 San Francisco, CA Rechargery Relay - Alemany Blvd</td></tr>
 <tr><td>CA</td><td>🟨 San Marcos, CA Rechargery Relay - Rancho Santa Fe Rd</td></tr>
 <tr><td>CA</td><td>🟨 Santa Ana, CA Rechagery Relay - S Main St</td></tr>
-<tr><td>CA</td><td>🟨 Tulare, CA Rechargery Relay - East Prosperity Ave</td></tr>
+<tr><td>CA</td><td>🟨 Torrance, CA Rechargery Relay - Sepulveda Blvd</td></tr>
 <tr><td>CA</td><td>🟨 Willows, CA Rechargery Relay - N Humboldt Ave</td></tr>
 <tr><td>CO</td><td>🟨 Centennial, CO Rechargery Relay - S Colorado Blvd</td></tr>
 <tr><td>CO</td><td>🟨 Greenwood Village, CO Rechargery Relay - South Boston St</td></tr>
 <tr><td>CT</td><td>🟨 Bridgeport, CT Rechargery - Fairfield Ave</td></tr>
+<tr><td>FL</td><td>🟨 Holiday, FL Rechargery @ Wawa - US Hwy 19</td></tr>
 <tr><td>FL</td><td>🟨 Medly, FL Rechargery @ Wawa - NW South River Dr</td></tr>
 <tr><td>FL</td><td>🟨 North Lauderdale, FL Rechargery @ Wawa - W McNab Rd</td></tr>
-<tr><td>FL</td><td>🟨 Orlando, FL Rechargery @ Wawa - W Sand Lake Rd</td></tr>
-<tr><td>FL</td><td>🟨 Orlando, FL Rechargery Relay - E Colonial Dr</td></tr>
 <tr><td>FL</td><td>🟨 Pembroke Pines, FL Rechargery Relay - Pines Blvd</td></tr>
 <tr><td>GA</td><td>🟨 Richmond Hill, GA Rechargery Relay - US 17</td></tr>
 <tr><td>MD</td><td>🟨 Baltimore, MD Rechargery @ Wawa - Eastern Ave</td></tr>
-<tr><td>MD</td><td>🟨 Baltimore, MD Rechargery Relay - E Belvedere Ave</td></tr>
 <tr><td>MD</td><td>🟨 New Market, MD Rechargery Relay - Rotary Ave</td></tr>
 <tr><td>MI</td><td>🟨 Oak Park, MI Rechargery Relay - Greenfield Rd</td></tr>
 <tr><td>MN</td><td>🟨 New Hope, MN Rechargery @ Hy-Vee - N 42nd Ave</td></tr>
@@ -355,5 +359,5 @@ Report generated 2026-12-07 20:16
 <tr><td>VA</td><td>🟨 Stafford, VA Rechargery @ Wawa - Richmond Hwy</td></tr>
 <tr><td>WA</td><td>🟨 Tukwila, WA Rechargery Relay - Tukwila Intl Blvd</td></tr>
 </tbody>
-<tfoot><tr><th>Total (2 statuses)</th><th>289</th></tr></tfoot>
+<tfoot><tr><th>Total (2 statuses)</th><th>293</th></tr></tfoot>
 </table>
