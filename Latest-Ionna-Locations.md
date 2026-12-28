@@ -1,8 +1,8 @@
 # Ionna Locations Report
 
 **295 locations**\
-Data gathered 2026-12-21\
-Report generated 2026-12-21 11:14
+Data gathered 2026-12-28\
+Report generated 2026-12-28 14:28
 
 ## Locations by State
 
@@ -10,12 +10,12 @@ Report generated 2026-12-21 11:14
 <thead><tr><th>State</th><th>Open</th><th>Opening Soon</th><th>Closed</th><th>Total</th></tr></thead>
 <tbody>
 <tr><td>AR</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
-<tr><td>AZ</td><td>6</td><td>4</td><td>0</td><td>10</td></tr>
+<tr><td>AZ</td><td>7</td><td>3</td><td>0</td><td>10</td></tr>
 <tr><td>CA</td><td>24</td><td>21</td><td>0</td><td>45</td></tr>
 <tr><td>CO</td><td>6</td><td>2</td><td>0</td><td>8</td></tr>
 <tr><td>CT</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
 <tr><td>FL</td><td>34</td><td>4</td><td>0</td><td>38</td></tr>
-<tr><td>GA</td><td>11</td><td>3</td><td>0</td><td>14</td></tr>
+<tr><td>GA</td><td>12</td><td>2</td><td>0</td><td>14</td></tr>
 <tr><td>IL</td><td>14</td><td>0</td><td>0</td><td>14</td></tr>
 <tr><td>IN</td><td>5</td><td>0</td><td>0</td><td>5</td></tr>
 <tr><td>KS</td><td>3</td><td>0</td><td>0</td><td>3</td></tr>
@@ -42,7 +42,7 @@ Report generated 2026-12-21 11:14
 <tr><td>WA</td><td>10</td><td>1</td><td>0</td><td>11</td></tr>
 <tr><td>WI</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
 </tbody>
-<tfoot><tr><th>Total (32 states)</th><th>241</th><th>53</th><th>1</th><th>295</th></tr></tfoot>
+<tfoot><tr><th>Total (32 states)</th><th>243</th><th>51</th><th>1</th><th>295</th></tr></tfoot>
 </table>
 
 ## Locations by Type
@@ -63,10 +63,11 @@ Report generated 2026-12-21 11:14
 <table>
 <thead><tr><th>State</th><th>Rechargery</th></tr></thead>
 <tbody>
-<tr><th colspan="2">Open (241)</th></tr>
+<tr><th colspan="2">Open (243)</th></tr>
 <tr><td>AR</td><td>🟩 Little Rock, AR Rechargery @ Casey&#39;s - Stagecoach Rd</td></tr>
 <tr><td>AZ</td><td>🟩 Anthem, AZ Rechargery @ Circle K - W Anthem Way</td></tr>
 <tr><td>AZ</td><td>🟩 Goodyear, AZ Rechargery @ Circle K - W McDowell Rd</td></tr>
+<tr><td>AZ</td><td>🟩 Marana, AZ Rechargery @ Circle K - W Cortaro Farms Rd</td></tr>
 <tr><td>AZ</td><td>🟩 Page, AZ Rechargery @ Circle K - N Lake Powell Blvd</td></tr>
 <tr><td>AZ</td><td>🟩 Tempe, AZ Rechargery - N Scottsdale Rd</td></tr>
 <tr><td>AZ</td><td>🟩 Willcox, AZ Rechargery Relay - W Rex Allen Dr</td></tr>
@@ -142,6 +143,7 @@ Report generated 2026-12-21 11:14
 <tr><td>GA</td><td>🟩 Cordele, GA Rechargery Relay - 16th Ave E</td></tr>
 <tr><td>GA</td><td>🟩 Forest Park, GA Rechargery - Frontage Rd</td></tr>
 <tr><td>GA</td><td>🟩 Kingsland, GA Rechargery @ Circle K - Hwy 40 East</td></tr>
+<tr><td>GA</td><td>🟩 Macon, GA Rechargery @ Circle K - Hartley Bridge Rd</td></tr>
 <tr><td>GA</td><td>🟩 Tifton, GA - Rechargery @ Circle K - Union Rd</td></tr>
 <tr><td>GA</td><td>🟩 Tifton, GA Rechargery @ Wawa - 7th Street West</td></tr>
 <tr><td>GA</td><td>🟩 Valdosta, GA Rechargery Relay - Norman Dr</td></tr>
@@ -305,8 +307,7 @@ Report generated 2026-12-21 11:14
 <tr><td>WA</td><td>🟩 Vancouver, WA Rechargery Relay - SE 15th St</td></tr>
 <tr><td>WI</td><td>🟩 Janesville, WI Rechargery Relay - Morse St</td></tr>
 <tr><td>WI</td><td>🟩 Lake Delton, WI Rechargery Relay - Gasser Rd</td></tr>
-<tr><th colspan="2">Opening Soon (53)</th></tr>
-<tr><td>AZ</td><td>🟨 Marana, AZ Rechargery @ Circle K - W Cortaro Farms Rd</td></tr>
+<tr><th colspan="2">Opening Soon (51)</th></tr>
 <tr><td>AZ</td><td>🟨 Payson, AZ Rechargery @ Circle K - S Beeline Hwy</td></tr>
 <tr><td>AZ</td><td>🟨 Surprise, AZ Rechargery Relay - W Greenway Rd</td></tr>
 <tr><td>AZ</td><td>🟨 Tucson, AZ Rechargery Relay - E Tucson Marketplace Blvd</td></tr>
@@ -339,7 +340,6 @@ Report generated 2026-12-21 11:14
 <tr><td>FL</td><td>🟨 North Lauderdale, FL Rechargery @ Wawa - W McNab Rd</td></tr>
 <tr><td>FL</td><td>🟨 Pembroke Pines, FL Rechargery Relay - Pines Blvd</td></tr>
 <tr><td>GA</td><td>🟨 Columbus, GA Rechargery @ Circle K - Veterans Pkwy</td></tr>
-<tr><td>GA</td><td>🟨 Macon, GA Rechargery @ Circle K - Hartley Bridge Rd</td></tr>
 <tr><td>GA</td><td>🟨 Richmond Hill, GA Rechargery Relay - US 17</td></tr>
 <tr><td>MD</td><td>🟨 Baltimore, MD Rechargery @ Wawa - Eastern Ave</td></tr>
 <tr><td>MD</td><td>🟨 New Market, MD Rechargery Relay - Rotary Ave</td></tr>
